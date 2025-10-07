@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modernismo – 2ª Fase: Autores e Obras</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#fafafa; color:#222; margin:0; }
+    header { background:#f5f5f5; padding:18px; text-align:center; border-bottom:1px solid #e5e5e5; }
+    .container { max-width:1100px; margin:18px auto; padding:0 12px 60px; }
+    .search-box { margin-top:10px; }
+    input[type="text"]{ width:100%; max-width:480px; padding:8px 10px; border-radius:6px; border:1px solid #ccc; }
+    .autor-card { background:#fff; border:1px solid #e6e6e6; border-radius:8px; padding:14px; margin:16px 0; box-shadow:0 1px 3px rgba(0,0,0,0.03); }
+    .autor-card h2 { margin:0 0 8px; }
+    .bio { margin:0 0 10px; }
+    .more-text { display:none; }
+    .read-more { color:#0077cc; cursor:pointer; text-decoration:underline; margin-left:8px; }
+    .obras h3 { margin:10px 0 8px; }
+    .work { display:inline-block; width:130px; margin:6px; text-align:center; vertical-align:top; cursor:pointer; }
+    .work img { width:120px; height:160px; object-fit:cover; border-radius:6px; display:block; margin:0 auto 6px; }
+    .work p { margin:0; font-size:14px; }
+    footer { text-align:center; padding:18px 0; color:#666; }
+    /* modal */
+    .modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); align-items:center; justify-content:center; z-index:9999; }
+    .modal .modal-content { background:#fff; width:calc(100% - 40px); max-width:720px; padding:18px; border-radius:10px; position:relative; max-height:80vh; overflow:auto; }
+    .modal .close { position:absolute; right:12px; top:8px; font-size:22px; cursor:pointer; }
+    @media (min-width:800px){
+      .work { width:150px; }
+      .work img { width:140px; height:180px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Modernismo – Segunda Fase: Autores e Obras</h1>
+    <div class="search-box">
+      <input id="barraPesquisa" type="text" placeholder="Pesquisar autor ou obra..." oninput="pesquisarAutor()" />
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- 1) Carlos Drummond de Andrade -->
+    <section class="autor-card" data-autor="carlos drummond de andrade">
+      <h2>Carlos Drummond de Andrade (1902–1987)</h2>
+      <p class="bio">
+        Carlos Drummond de Andrade nasceu em Itabira, Minas Gerais, e se tornou um dos maiores nomes da poesia brasileira.
+        Seu estilo combinava lirismo, crítica social, ironia e reflexões sobre a condição humana.
+        <span class="more-text">
+          Participou ativamente da segunda geração modernista com obras que transitam entre o íntimo e o social.
+          Trabalhou também como cronista e teve papel importante em jornais e revistas culturais.
+          Seus poemas abordam cidade, memória, amor e política com grande sensibilidade.
+          É leitura obrigatória para quem estuda a poesia modernista brasileira.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Alguma Poesia">
+          <img src="Alguma Poesia.jfif" alt="Alguma Poesia" />
+          <p><b>Alguma Poesia</b><br/>(1930)</p>
+        </div>
+        <div class="work" data-name="Sentimento do Mundo">
+          <img src="Sentimento do Mundo - Copia.jfif" alt="Sentimento do Mundo" />
+          <p><b>Sentimento do Mundo</b><br/>(1940)</p>
+        </div>
+        <div class="work" data-name="A Rosa do Povo">
+          <img src="rosa.jfif" alt="A Rosa do Povo" />
+          <p><b>A Rosa do Povo</b><br/>(1945)</p>
+        </div>
+        <div class="work" data-name="Claro Enigma">
+          <img src="claro.jfif" alt="Claro Enigma" />
+          <p><b>Claro Enigma</b><br/>(1951)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) João Cabral de Melo Neto -->
+    <section class="autor-card" data-autor="joao cabral de melo neto">
+      <h2>João Cabral de Melo Neto (1920–1999)</h2>
+      <p class="bio">
+        João Cabral de Melo Neto nasceu em Recife e destacou-se pela poesia de construção rigorosa e linguagem objetiva.
+        Sua obra evita sentimentalismo, privilegiando precisão, imagem e função social do poema.
+        <span class="more-text">
+          Atuou como diplomata e viveu em vários países, o que ampliou seu olhar cultural e político.
+          Em poemas como <i>Morte e Vida Severina</i> combinou narrativa e denúncia social sobre o Nordeste.
+          Era conhecido por tratar a poesia como um trabalho técnico e artesanal.
+          Sua influência na poesia brasileira é marcada por clareza e disciplina formal.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Pedra do Sono">
+          <img src="pedra.jfif" alt="Pedra do Sono" />
+          <p><b>Pedra do Sono</b><br/>(1942)</p>
+        </div>
+        <div class="work" data-name="O Engenheiro">
+          <img src="engeinheiro.jfif" alt="O Engenheiro" />
+          <p><b>O Engenheiro</b><br/>(1945)</p>
+        </div>
+        <div class="work" data-name="Psicologia da Composição">
+          <img src="Psicologia da Composição.jfif" alt="Psicologia da Composição" />
+          <p><b>Psicologia da Composição</b><br/>(1947)</p>
+        </div>
+        <div class="work" data-name="Morte e Vida Severina">
+          <img src="Morte e Vida Severina.jfif" alt="Morte e Vida Severina" />
+          <p><b>Morte e Vida Severina</b><br/>(1955)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) Cecília Meireles (user provided text exactly used here) -->
+    <section class="autor-card" data-autor="cecilia meireles">
+      <h2>Cecília Meireles (1901–1964)</h2>
+      <p class="bio">
+        Cecília Meireles (1901–1964) foi poetisa, professora e jornalista. Sua poesia é marcada pelo lirismo, musicalidade e temática existencial. 
+        Explorou o tempo, a memória e a condição humana de forma delicada e profunda.
+        <span class="more-text">
+          Também escreveu livros infantis e participou ativamente do modernismo brasileiro.
+          Sua obra combina erudição e sensibilidade, influenciando gerações de poetas.
+          Transformou experiências pessoais e históricas em poemas universais.
+          Seu alcance e musicalidade tornaram-na referência incontornável da poesia brasileira.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Viagem">
+          <img src="viagem.jfif" alt="Viagem" />
+          <p><b>Viagem</b><br/>(1939)</p>
+        </div>
+        <div class="work" data-name="Mar Absoluto">
+          <img src="Mar Absoluto.jpg" alt="Mar Absoluto" />
+          <p><b>Mar Absoluto</b><br/>(1945)</p>
+        </div>
+        <div class="work" data-name="Retrato Natural">
+          <img src="Retrato Natural.jfif" alt="Retrato Natural" />
+          <p><b>Retrato Natural</b><br/>(1949)</p>
+        </div>
+        <div class="work" data-name="Romanceiro da Inconfidência">
+          <img src="romanceiro.jfif" alt="Romanceiro da Inconfidência" />
+          <p><b>Romanceiro da Inconfidência</b><br/>(1953)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) Murilo Mendes -->
+    <section class="autor-card" data-autor="murilo mendes">
+      <h2>Murilo Mendes (1901–1975)</h2>
+      <p class="bio">
+        Murilo Mendes nasceu em Juiz de Fora e foi um poeta que uniu surrealismo, espiritualidade e crítica social.
+        Sua produção é marcada por imagens fortes, invenção verbal e compromisso com o tempo histórico.
+        <span class="more-text">
+          Viveu parte da vida na Europa, onde manteve contato com correntes vanguardistas e intelectuais.
+          Publicou livros que alternam humor, dor e visualidade onírica, aproximando o público do novo.
+          Atuou também como ensaísta e tradutor, ajudando a difundir autores estrangeiros no Brasil.
+          É lembrado pela inventividade formal e pela presença mística em sua poesia.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Poemas de Deus e do Diabo">
+          <img src="Poemas de Deus e do Diabo.jfif" alt="Poemas de Deus e do Diabo" />
+          <p><b>Poemas de Deus e do Diabo</b><br/>(1935)</p>
+        </div>
+        <div class="work" data-name="História do Brasil">
+          <img src="História do Brasil.jfif" alt="História do Brasil" />
+          <p><b>História do Brasil</b><br/>(1936)</p>
+        </div>
+        <div class="work" data-name="O Visionário">
+          <img src="O Visionário.jfif" alt="O Visionário" />
+          <p><b>O Visionário</b><br/>(1941)</p>
+        </div>
+        <div class="work" data-name="Poesia Liberdade">
+          <img src="Poesia Liberdade.jfif" alt="Poesia Liberdade" />
+          <p><b>Poesia Liberdade</b><br/>(1947)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) Graciliano Ramos -->
+    <section class="autor-card" data-autor="graciliano ramos">
+      <h2>Graciliano Ramos (1892–1953)</h2>
+      <p class="bio">
+        Graciliano Ramos nasceu em Quebrangulo, Alagoas, e se firmou como romancista de grande fôlego crítico.
+        Sua prosa curta e econômica revela tragédias sociais e condições humanas extremas.
+        <span class="more-text">
+          Foi prefeito de uma cidade e viveu experiências públicas que marcaram sua visão política.
+          Preso no Estado Novo, registrou essa experiência em narrativas de grande força moral.
+          Obras como <i>Vidas Secas</i> denunciam a seca, miséria e a sobrevivência do sertanejo.
+          Sua escrita é referência do realismo social no Brasil.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Caetés">
+          <img src="Caetés.jfif" alt="Caetés" />
+          <p><b>Caetés</b><br/>(1933)</p>
+        </div>
+        <div class="work" data-name="São Bernardo">
+          <img src="São Bernardo.jfif" alt="São Bernardo" />
+          <p><b>São Bernardo</b><br/>(1934)</p>
+        </div>
+        <div class="work" data-name="Angústia">
+          <img src="Angústia.jfif" alt="Angústia" />
+          <p><b>Angústia</b><br/>(1936)</p>
+        </div>
+        <div class="work" data-name="Vidas Secas">
+          <img src="Vidas Secas.jfif" alt="Vidas Secas" />
+          <p><b>Vidas Secas</b><br/>(1938)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) José Lins do Rego -->
+    <section class="autor-card" data-autor="jose lins do rego">
+      <h2>José Lins do Rego (1901–1957)</h2>
+      <p class="bio">
+        José Lins do Rego nasceu em Pilar, Paraíba, e se destacou como romancista regionalista que retratou o Nordeste.
+        Sua série sobre o ciclo da cana-de-açúcar mostra personagens e paisagens de engenhos e fazendas.
+        <span class="more-text">
+          Seus romances têm tom memorialista e muitas vezes abordam a decadência de estruturas sociais tradicionais.
+          Atuou como jornalista e cronista, mantendo forte presença cultural no país.
+          Captou bem o choque entre antigo e moderno nas regiões rurais brasileiras.
+          Tornou-se autor popular e estudado por sua representação social e histórica.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Menino de Engenho">
+          <img src="Menino de Engenho.jfif" alt="Menino de Engenho" />
+          <p><b>Menino de Engenho</b><br/>(1932)</p>
+        </div>
+        <div class="work" data-name="Doidinho">
+          <img src="Doidinho - Copia.jfif" alt="Doidinho" />
+          <p><b>Doidinho</b><br/>(1933)</p>
+        </div>
+        <div class="work" data-name="Bangüê">
+          <img src="Bangüê.jfif" alt="Bangüê" />
+          <p><b>Bangüê</b><br/>(1934)</p>
+        </div>
+        <div class="work" data-name="Fogo Morto">
+          <img src="Fogo Morto.jfif" alt="Fogo Morto" />
+          <p><b>Fogo Morto</b><br/>(1943)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) Rachel de Queiroz -->
+    <section class="autor-card" data-autor="rachel de queiroz">
+      <h2>Rachel de Queiroz (1910–2003)</h2>
+      <p class="bio">
+        Rachel de Queiroz nasceu em Fortaleza e estreou com o romance <i>O Quinze</i>, sobre a seca e seus impactos.
+        Sua obra combina denúncia social e empatia com personagens do sertão nordestino.
+        <span class="more-text">
+          Foi jornalista, cronista e a primeira mulher a entrar na Academia Brasileira de Letras.
+          Ao longo da vida produziu romances, memórias e peças teatrais, mantendo presença pública ativa.
+          Recebeu prêmios e reconhecimento internacional, por sua contribuição à língua e cultura.
+          Sua escrita direta e envolvente marcou a literatura brasileira do século XX.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="O Quinze">
+          <img src="O Quinze - Copia.jfif" alt="O Quinze" />
+          <p><b>O Quinze</b><br/>(1930)</p>
+        </div>
+        <div class="work" data-name="João Miguel">
+          <img src="João Miguel - Copia.jfif" alt="João Miguel" />
+          <p><b>João Miguel</b><br/>(1932)</p>
+        </div>
+        <div class="work" data-name="Caminho de Pedras">
+          <img src="Caminho de Pedras.jfif" alt="Caminho de Pedras" />
+          <p><b>Caminho de Pedras</b><br/>(1937)</p>
+        </div>
+        <div class="work" data-name="As Três Marias">
+          <img src="As Três Marias.jfif" alt="As Três Marias" />
+          <p><b>As Três Marias</b><br/>(1939)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) Jorge Amado -->
+    <section class="autor-card" data-autor="jorge amado">
+      <h2>Jorge Amado (1912–2001)</h2>
+      <p class="bio">
+        Jorge Amado nasceu em Itabuna, Bahia, e escreveu romances que transformaram a cultura baiana em literatura popular.
+        Seus livros combinam crítica social, humor, sensualidade e exaltação da cultura popular.
+        <span class="more-text">
+          Foi politicamente engajado e teve obras adaptadas para cinema, TV e teatro, alcançando enorme público.
+          Temas recorrentes: trabalho, desigualdade, religiosidade e mitos urbanos do Nordeste.
+          Sua escrita é calorosa, colorida e repleta de personagens marcantes.
+          Jorge Amado é um dos autores brasileiros mais traduzidos e lidos internacionalmente.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Cacau">
+          <img src="Cacau.jfif" alt="Cacau" />
+          <p><b>Cacau</b><br/>(1933)</p>
+        </div>
+        <div class="work" data-name="Suor">
+          <img src="Suor.jfif" alt="Suor" />
+          <p><b>Suor</b><br/>(1934)</p>
+        </div>
+        <div class="work" data-name="Jubiabá">
+          <img src="Jubiabá - Copia.jfif" alt="Jubiabá" />
+          <p><b>Jubiabá</b><br/>(1935)</p>
+        </div>
+        <div class="work" data-name="Capitães da Areia">
+          <img src="Capitães da Areia - Copia.jfif" alt="Capitães da Areia" />
+          <p><b>Capitães da Areia</b><br/>(1937)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9) Érico Veríssimo -->
+    <section class="autor-card" data-autor="erico verissimo">
+      <h2>Érico Veríssimo (1905–1975)</h2>
+      <p class="bio">
+        Érico Veríssimo nasceu em Cruz Alta (RS) e é autor de romances históricos e sociais.
+        Sua trilogia <i>O Tempo e o Vento</i> narra a formação do sul do Brasil com grande ambição narrativa.
+        <span class="more-text">
+          Trabalhou como cronista, tradutor e diretor cultural, mantendo ampla circulação de suas obras.
+          Seus livros combinam enredo envolvente e atenção ao contexto histórico e social.
+          Foi amplamente lido em escolas e universidades, e teve reconhecimento internacional.
+          Sua obra atravessa gerações e permanece presente em estudos literários.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Clarissa">
+          <img src="Clarissa - Copia.jfif" alt="Clarissa" />
+          <p><b>Clarissa</b><br/>(1933)</p>
+        </div>
+        <div class="work" data-name="Caminhos Cruzados">
+          <img src="Caminhos Cruzados.jfif" alt="Caminhos Cruzados" />
+          <p><b>Caminhos Cruzados</b><br/>(1935)</p>
+        </div>
+        <div class="work" data-name="Música ao Longe">
+          <img src="Música ao Longe - Copia.jfif" alt="Música ao Longe" />
+          <p><b>Música ao Longe</b><br/>(1935)</p>
+        </div>
+        <div class="work" data-name="O Tempo e o Vento">
+          <img src="O Tempo e o Vento - Copia.jfif" alt="O Tempo e o Vento" />
+          <p><b>O Tempo e o Vento</b><br/>(1949)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10) Lúcio Cardoso -->
+    <section class="autor-card" data-autor="lucio cardoso">
+      <h2>Lúcio Cardoso (1912–1968)</h2>
+      <p class="bio">
+        Lúcio Cardoso nasceu em Curvelo (MG) e destacou-se por uma prosa psicológica e intensa.
+        Seus romances exploram tragédias familiares, culpa, religiosidade e desejo com forte carga emocional.
+        <span class="more-text">
+          Atuou também como dramaturgo e intelectual ligado a círculos artísticos do Rio de Janeiro.
+          <i>Crônica da Casa Assassinada</i> é considerada sua obra-prima, de grande profundidade narrativa.
+          A escrita de Lúcio combina lirismo e tensão dramática, aproximando-o do romance existencial.
+          Continua sendo estudado por sua originalidade e potência literária.
+        </span>
+        <span class="read-more">Leia mais</span>
+      </p>
+      <div class="obras">
+        <h3>Obras</h3>
+        <div class="work" data-name="Maleita">
+          <img src="Maleita.jfif" alt="Maleita" />
+          <p><b>Maleita</b><br/>(1934)</p>
+        </div>
+        <div class="work" data-name="Salgueiro">
+          <img src="Salgueiro - Copia.jfif" alt="Salgueiro" />
+          <p><b>Salgueiro</b><br/>(1935)</p>
+        </div>
+        <div class="work" data-name="Inácio">
+          <img src="Inácio - Copia.jfif" alt="Inácio" />
+          <p><b>Inácio</b><br/>(1944)</p>
+        </div>
+        <div class="work" data-name="Crônica da Casa Assassinada">
+          <img src="Crônica da Casa Assassinada.jfif" alt="Crônica da Casa Assassinada" />
+          <p><b>Crônica da Casa Assassinada</b><br/>(1959)</p>
+        </div>
+      </div>
+    </section>
+
+  </div> <!-- /container -->
+
+  <footer>
+    <small>😊 Site criado por Xandy 😊</small>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <span class="close" id="modalClose">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // ---------- READ MORE ----------
+    document.querySelectorAll('.autor-card').forEach(card => {
+      const link = card.querySelector('.read-more');
+      if (!link) return;
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const more = card.querySelector('.more-text');
+        if (!more) return;
+        if (more.style.display === 'inline') {
+          more.style.display = 'none';
+          link.textContent = 'Leia mais';
+        } else {
+          more.style.display = 'inline';
+          link.textContent = 'Leia menos';
+        }
+      });
+    });
+
+    // ---------- PESQUISA ----------
+    function pesquisarAutor() {
+      const q = document.getElementById('barraPesquisa').value.toLowerCase().trim();
+      document.querySelectorAll('.autor-card').forEach(card => {
+        const nome = card.querySelector('h2').innerText.toLowerCase();
+        const obras = Array.from(card.querySelectorAll('.work')).map(w => w.getAttribute('data-name').toLowerCase());
+        const match = nome.includes(q) || obras.some(o => o.includes(q));
+        card.style.display = match ? '' : 'none';
+      });
+    }
+
+    // ---------- DESCRIÇÕES (cada texto ~ 6 linhas) ----------
+    const descricoes = {
+      /* Drummond */
+      "Alguma Poesia": `Primeiro livro de Carlos Drummond de Andrade, publicado em 1930. 
+Revela uma linguagem modernista em formação, com humor, ironia e percepção do cotidiano. 
+Apresenta poemas que já mostram sensibilidade social e dimensão lírica. 
+Marca a entrada de Drummond no panorama literário brasileiro com voz própria. 
+Traz temas urbanos, amorosos e reflexões sobre a vida. 
+Importante para entender o início da sua trajetória poética.`,
+      "Sentimento do Mundo": `Coletânea publicada em 1940 que reflete angústias do período bélico e social. 
+Os poemas mostram preocupação com injustiças, opressões e a condição humana. 
+Mistura lirismo pessoal e engajamento coletivo em versos contundentes. 
+A linguagem é potente e acessível, com imagens de forte impacto. 
+É leitura fundamental para compreender o engajamento de Drummond. 
+Continuamente estudada em cursos de literatura.`,
+      "A Rosa do Povo": `Publicado em 1945, reúne poemas sobre guerra, cidade e memória. 
+Equilibra engajamento político e introspecção lírica, com tom crítico e sensível. 
+Mostra o poeta atento ao tempo histórico e à experiência comum dos indivíduos. 
+Reforça a importância de Drummond como voz socialmente consciente. 
+É uma das obras centrais da sua produção poética. 
+Imprescindível para estudos de modernismo engajado.`,
+      "Claro Enigma": `Obra de 1951, com tom mais existencial e reflexivo. 
+Explora temas como o tempo, a morte e a condição humana com profundidade. 
+Os poemas apresentam linguagem concisa e imagens densas. 
+Revela maturidade poética e preocupação filosófica. 
+Mistura melancolia e observação crítica do ser humano. 
+É referência para quem pesquisa a evolução temática de Drummond.`,
+
+      /* João Cabral */
+      "Pedra do Sono": `Coletânea que apresenta experimentos formais e sensibilidade regional. 
+Poemas de economia verbal e imagem precisa, marcando a estética do autor. 
+Tratam da paisagem nordestina e de processos sociais. 
+Revela preocupação com a estrutura do poema e a função social da poesia. 
+Mostra influência da disciplina e do rigor técnico na escrita. 
+Importante para entender seu trabalho inicial.`,
+      "O Engenheiro": `Obra que aprofunda a estética racional e a observação social do poeta. 
+Textos que unem imagens concretas e reflexão crítica sobre o cotidiano. 
+Traz atenção à forma e à economia de linguagem. 
+Demonstra o cuidado técnico que caracteriza sua produção. 
+Valiosa para estudantes de prosódia e composição poética. 
+Reforça sua posição como poeta de técnica apurada.`,
+      "Psicologia da Composição": `Conjunto de textos e reflexões sobre criação poética e técnica. 
+Discute processos de elaboração do poema e escolhas formais. 
+É leitura útil para quem estuda composição literária. 
+Revela o lado teórico do autor e sua preocupação com a linguagem. 
+Ajuda a compreender sua prática poética rigorosa. 
+Referência de teoria e prática da escrita.`,
+      "Morte e Vida Severina": `Poema dramático que retrata a vida do retirante nordestino. 
+É narrativo, performático e foi adaptado para teatro e música. 
+Denuncia a miséria, a migração e a resistência do trabalhador rural. 
+Combina simplicidade narrativa e impacto social profundo. 
+Tornou-se um símbolo da literatura nordestina contemporânea. 
+Muito usado em salas de aula e produções artísticas.`,
+
+      /* Cecília */
+      "Viagem": `Poemas publicados em 1939 que tratam de passagem, tempo e memória. 
+Linguagem musical e imagens delicadas definem a obra. 
+Reflete sobre efemeridade e experiência humana com sutileza. 
+Equilibra forma e sentimento de modo refinado. 
+Importante para estudar a fase lírica madura da autora. 
+Aproxima o leitor de reflexões universais por meio do íntimo.`,
+      "Mar Absoluto": `Coletânea que explora imagens marítimas e temas do eu e do mundo. 
+Possui forte musicalidade e simbolismo, com poemas densos e meditativos. 
+Trabalha memória histórica e sentimento pessoal com equilíbrio. 
+Demonstra domínio técnico e sensibilidade temática. 
+Consolida a voz poética de Cecília entre as maiores do país. 
+Relevante na crítica literária por sua riqueza imagética.`,
+      "Retrato Natural": `Livro que reúne poemas de maturidade formal e sensibilidade temática. 
+A autora retoma temas como infância, tempo e identidade cultural. 
+Linguagem polida, musical e reflexiva marca o conjunto. 
+Contribui para o cânone da poesia brasileira feminina. 
+É citado em estudos sobre tradição e modernidade poética. 
+Revela a consagração de sua voz literária.`,
+      "Romanceiro da Inconfidência": `Obra histórica em versos que revisita a Inconfidência Mineira com lirismo. 
+Combina pesquisa histórica e imaginação poética ao humanizar personagens. 
+Trabalha memória coletiva e identidade nacional em tom épico e delicado. 
+É considerada uma das grandes obras de poesia narrativa do país. 
+Revela erudição e capacidade de transformar história em poesia. 
+Leitura fundamental para cursos de literatura brasileira.`,
+
+      /* Murilo Mendes */
+      "Poemas de Deus e do Diabo": `Livro que mistura imagens religiosas e críticas sociais. 
+Poemas intensos e surpreendentes, com influência do simbolismo e do surrealismo. 
+Exploram tensão entre sagrado e profano em linguagem inventiva. 
+Mostram a busca de uma voz moderna e pública. 
+Revelam originalidade imagética do autor. 
+Importante para estudos de vanguarda no Brasil.`,
+      "História do Brasil": `Coletânea poética que revisita episódios históricos com olhar crítico. 
+Une consciência histórica e subjetividade lírica em versos densos. 
+Permite reflexão sobre identidade, poder e memória coletiva. 
+Mostra o compromisso do poeta com questões nacionais. 
+Trabalha linguagem inovadora e crítica social. 
+Leitura útil para discutir poesia e história.`,
+      "O Visionário": `Obra que mistura fantasia, crítica social e força imagética. 
+Poemas carregados de imagens oníricas e reflexões existenciais. 
+Exploram conflito entre desejo e realidade com lirismo. 
+Revelam maturidade estética e domínio formal do autor. 
+Aproxima a linguagem poética de horizontes simbólicos. 
+Importante para estudos de modernismo e surrealismo.`,
+      "Poesia Liberdade": `Coletânea que enfatiza tema da liberdade e compromisso social. 
+Poemas que mesclam engajamento e experimentação formal. 
+Mostram busca por uma poesia viva, conectada ao tempo. 
+Reafirmam o papel do poeta como crítico cultural. 
+Reúnem textos representativos da fase madura do autor. 
+Valiosa para reflexão sobre arte e política.`,
+
+      /* Graciliano */
+      "Caetés": `Romance que explora conflitos pessoais e sociedade provincial. 
+Mostra estilo conciso, diálogo psicológico e crítica social. 
+Apresenta personagem complexos em cenário marcante do Nordeste. 
+Antecede sua obra-prima, consolidando tema e estilo. 
+É leitura essencial para entender o autor em formação. 
+Reflete compromisso com literatura engajada.`,
+      "São Bernardo": `Romance de 1934 que traz protagonista ambicioso e tema da propriedade. 
+Narrativa introspectiva com linguagem econômica e precisão psicológica. 
+Examina poder, fracasso e relações sociais com densidade. 
+Mostra o talento do autor para a construção de personagem. 
+Obra de referência do realismo moderno no Brasil. 
+Lida frequentemente em cursos de literatura brasileira.`,
+      "Angústia": `Romance marcado pela tensão psicológica e busca de sentido. 
+A narrativa apresenta atmosfera opressiva e personagem atormentado. 
+Revela habilidade do autor em construir clima e voz singular. 
+Reflete questões de identidade e fracasso humano. 
+Importante texto do modernismo crítico e realista. 
+Oferece estudo rico sobre técnica narrativa.`,
+      "Vidas Secas": `Romance que retrata a vida de um grupo de retirantes no sertão nordestino. 
+Fala de miséria, resistência e condições adversas com estilo austero. 
+Personagens emblemáticos e cenas inesquecíveis compõem a narrativa. 
+É um dos maiores romances regionalistas do país. 
+Utilizado amplamente no ensino por sua força humana e estética. 
+Consolida Graciliano como autor socialmente comprometido.`,
+
+      /* José Lins */
+      "Menino de Engenho": `Romance de memória que retrata infância em engenho de açúcar. 
+Narrativa rica em detalhes sociais, costumes e hierarquias locais. 
+Mostra o mundo rural com ambivalência: afeto e crueldade. 
+É a obra inaugural do ciclo canavieiro do autor. 
+Dá voz a uma infância marcada por tradições e transformações. 
+Referência para estudos de regionalismo literário.`,
+      "Doidinho": `Romance que segue temas do cotidiano rural e personagens singulares. 
+Apresenta crítica social e descrição memorialista. 
+Explora conflitos familiares e sociais com narrativa envolvente. 
+Reflete mudanças no campo frente à modernidade. 
+Textos de tensão psicológica e observação social. 
+Contribui para o entendimento do ciclo regionalista.`,
+      "Bangüê": `Obra que aborda economia do açúcar e relações de trabalho no Nordeste. 
+Oferece panorama das transformações sociais e dos atores envolvidos. 
+Caracteriza vividamente ambientes e conflitos regionais. 
+Texto de tom crítico e memorialístico. 
+Rico em imagens e personagens emblemáticos. 
+Importante documento literário sobre o Brasil rural.`,
+      "Fogo Morto": `Romance denso sobre decadência social em cidade açucareira. 
+Aborda fim de ciclo, conflitos e memória comunitária. 
+Linguagem trabalhada e descrição minuciosa das relações locais. 
+É considerado uma das obras-primas do autor. 
+Reflete o apogeu e declínio de estruturas tradicionais. 
+Clássico do regionalismo moderno.`,
+
+      /* Rachel */
+      "O Quinze": `Romance que descreve os efeitos dramáticos da seca de 1915 no Ceará. 
+Mostra dificuldades, migração e estratégias de sobrevivência dos sertanejos. 
+Narrativa de forte realismo social e empatia pelos personagens. 
+Obra inaugural que projetou Rachel de Queiroz nacionalmente. 
+Exige leitura para compreender impactos climáticos e sociais no Nordeste. 
+Relevante em estudos sociais e literários sobre a seca.`,
+      "João Miguel": `Romance que segue preocupação social e retrato da vida nordestina. 
+Personagens Humanos confrontam adversidades e injustiças regionais. 
+Texto de sensibilidade narrativa e observação social. 
+A autora aprofunda temas de migração e sobrevivência. 
+Valor literário na construção de personagens realistas. 
+Importante para estudo do realismo nordestino.`,
+      "Caminho de Pedras": `Romance que aborda transformações de costumes e relações locais. 
+Caracteriza personagens e paisagens do sertão com sensibilidade. 
+Explora tensões entre tradição e mudança social. 
+Textos que privilegiam a narrativa humana sobre fenômenos econômicos. 
+Mostra alcance temático da autora além da seca. 
+Leitura rica para entender sua liderança literária.`,
+      "As Três Marias": `Obra que apresenta personagens femininas e seus destinos em contexto social difícil. 
+Revela temas de gênero, luta e sobrevivência no Nordeste. 
+É exemplo da capacidade de Rachel de representar vozes marginais. 
+Narrativa envolve empatia e crítica social. 
+Permanece como leitura emblemática de sua produção. 
+Importante para estudos de representação feminina na literatura brasileira.`,
+
+      /* Jorge Amado */
+      "Cacau": `Romance ambientado nas plantações de cacau da Bahia, retrata trabalho e poder. 
+Mostra trajetórias sociais, conflitos e interesses econômicos locais. 
+Apresenta personagens populares e complexos, com força narrativa. 
+Denuncia desigualdades e relações de exploração. 
+Importante para compreender a formação social da região. 
+Marca inicial da obra engajada de Jorge Amado.`,
+      "Suor": `Obra que revela condições de trabalho e vida dos trabalhadores urbanos e rurais. 
+Traz crítica social e atenção ao cotidiano do mundo do trabalho. 
+Narrativa direta e personagens representativos. 
+Complementa a visão engajada do autor sobre o Brasil. 
+Mostra a evolução de seu estilo narrativo. 
+Leitura útil para estudos sociais e literários.`,
+      "Jubiabá": `Romance que mistura pitoresco, política e figura do povo baiano. 
+Personagens cativantes e ambiente cultural rico definem a narrativa. 
+Traz crítica social e exalt 
+ação da cultura regional. 
+É considerada obra importante para entender a Bahia literária. 
+Mistura romance picaresco e denúncia social.`,
+      "Capitães da Areia": `Romance sobre meninos de rua em Salvador que vive em gueto urbano. 
+Denuncia exclusão, violência e estratégias de sobrevivência. 
+Personagens fortes, cheios de humanidade e contradições. 
+Obra teve grande repercussão social e adaptação teatral/televisiva. 
+Questiona responsabilidade social e instituições. 
+É uma das obras mais lidas e discutidas do autor.`,
+
+      /* Érico Veríssimo */
+      "Clarissa": `Romance urbano que descreve sonhos, desejos e conflitos de sua protagonista. 
+Apresenta estilo narrativo fluido e atenção à psicologia dos personagens. 
+Trata de relações sociais e dilemas morais em contexto brasileiro. 
+Exemplifica a capacidade do autor de unir enredo e reflexão. 
+Leitura valiosa para compreender sua obra inicial. 
+Destaca-se pela construção emocional dos personagens.`,
+      "Caminhos Cruzados": `Romance cotidiano sobre vidas que se entrelaçam em contexto urbano. 
+Mostra relações familiares, amores e crises pessoais com sensibilidade. 
+Aborda mudanças sociais e conflitos internos dos personagens. 
+Escrita clara e envolvente, voltada ao grande público. 
+Contribui para a popularidade do autor no Brasil. 
+Útil para estudo de técnicas narrativas do século XX.`,
+      "Música ao Longe": `Coletânea de contos/romances curtos que abordam temas variados. 
+Reúne peças que mostram a versatilidade do autor e sua sensibilidade social. 
+Trabalha memórias, música e ambientações afetivas. 
+É leitura complementar para entender sua poética. 
+Demonstra habilidade em diferentes gêneros. 
+Rico em imagens e situações humanas.`,
+      "O Tempo e o Vento": `Trilogia épica que narra a formação histórica do sul do Brasil. 
+Combina saga familiar e panorama social ao longo de décadas. 
+Obra de grande fôlego e alcance nacional, com personagens marcantes. 
+Reflete sobre identidade, política e transformações econômicas. 
+É considerada a obra-prima de Érico Veríssimo. 
+Base para estudos históricos e literários do país.`,
+
+      /* Lúcio Cardoso */
+      "Maleita": `Romance de juventude que mostra interesse por conflitos psicológicos e sociais. 
+Traça personagens em situações de tensão existencial. 
+Revela precoce domínio da linguagem e sensibilidade dramática. 
+Antecede preocupações que se aprofundarão em obras posteriores. 
+Importante para mapear a evolução do autor. 
+Demonstra vocação para a prosa intensa e lírica.`,
+      "Salgueiro": `Obra que mistura descrição social e análise das relações humanas. 
+Apresenta conflitos morais, paisagens e personagens em crise. 
+Possui traços autobiográficos e tensão narrativa. 
+Mostra o talento do autor para atmosferas densas. 
+Contribui para sua reputação entre a prosa modernista. 
+Leitura relevante para estudos de psicologia literária.`,
+      "Inácio": `Romance que explora personagens marcados por desejo e conflitos morais. 
+Trabalha introspecção e experiência social com densidade. 
+Apresenta linguagem lírica e forte carga emocional. 
+É exemplo do interesse do autor por drama íntimo. 
+Reconhecido por sua construção psicológica. 
+Continua estudado por sua originalidade temática.`,
+      "Crônica da Casa Assassinada": `Obra-prima do autor, romance sobre decadência familiar e social. 
+Mistura elementos psicológicos, míticos e realistas com grande tensão narrativa. 
+Personagens complexos e clima de tragédia permeiam a história. 
+É considerado um dos grandes romances brasileiros do século XX. 
+Aborda temas como culpa, memória e ruína social. 
+Imprescindível para estudos avançados de literatura brasileira.`
+    };
+
+    // ---------- MODAL ----------
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+    const modalClose = document.getElementById('modalClose');
+
+    // abrir modal ao clicar na imagem ou no bloco .work
+    document.querySelectorAll('.work').forEach(w => {
+      w.addEventListener('click', () => {
+        const nome = w.getAttribute('data-name');
+        modalTitle.textContent = nome;
+        modalBody.innerText = descricoes[nome] || "Descrição não encontrada.";
+        modal.style.display = 'flex';
+        modal.setAttribute('aria-hidden','false');
+      });
+    });
+
+    modalClose.addEventListener('click', ()=> {
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden','true');
+    });
+    window.addEventListener('click', (e)=> {
+      if(e.target === modal) { modal.style.display = 'none'; modal.setAttribute('aria-hidden','true'); }
+    });
+
+  </script>
+</body>
+</html>
